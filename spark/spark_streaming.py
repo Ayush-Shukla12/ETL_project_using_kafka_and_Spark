@@ -1,4 +1,4 @@
-# spark/spark_streaming.py
+ # spark/spark_streaming.py
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import from_json, col, regexp_replace
 from pyspark.sql.types import StructType, StructField, StringType, DoubleType
